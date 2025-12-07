@@ -1,4 +1,22 @@
 {
-  "name": "MoodTripAI",
-  "slug": "MoodTripAI"
+  "expo": {
+    "name": "MoodTripAI",
+    "slug": "MoodTripAI",
+    "scheme": "moodtripai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "owner": "sohanb64",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.sohan.moodtripai"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a51731b5-68fa-48a8-af88-f520b7cf5df1"
+      }
+    }
+  }
 }
