@@ -4,12 +4,12 @@ import { getFirestore } from "firebase/firestore";
 import ReactNativeAsyncStorage from "@react-native-async-storage/async-storage";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyC5aUaBQR2IdC3R9igsj9ox8S78fG2fVas",
-    authDomain: "moodtripai.firebaseapp.com",
-    projectId: "moodtripai",
-    storageBucket: "moodtripai.firebasestorage.app",
-    messagingSenderId: "565384188954",
-    appId: "1:565384188954:web:affe424f04dc597dbc6da3"
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_AUTH_DOMAIN",
+    projectId: "YOUR_PROJECT_ID",
+    storageBucket: "YOUR_STORAGE_BUCKET",
+    messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+    appId: "YOUR_APP_ID"
 };
 
 export const app = initializeApp(firebaseConfig);
